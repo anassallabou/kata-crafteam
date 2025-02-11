@@ -53,16 +53,8 @@ Elles n'ont pas de priorité entre elles, vous pouvez implémenter celles qui vo
 - Proposer une solution de persistence des données
 - Proposer une solution de cache
 
-#### Stream
+#### Stream (Bonus)
 - Proposer une solution de streaming de données
 - Proposer une solution de consommation et/ou production d'évènements
 
-### CI/CD
-- Proposer un system de CI/CD pour le projet
-- Proposer des tests End to End à destination de votre application
-
-### Packaging
-- Créer un container de votre application
-- Déployer votre application dans un pod
-- Créer une image native de votre application
 
